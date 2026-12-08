@@ -1,4 +1,4 @@
-# `code/` Directory Guide
+Directory Guide
 
 This directory contains the 29 self-contained Python scripts and bundled data (`data/`) supporting all experiments, figures, and interval-arithmetic verifications in the manuscript. Run all commands from the repository root; see the root [`README.md`](../README.md) for the full reproduction guide.
 
